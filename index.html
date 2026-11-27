@@ -1,0 +1,1217 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Space+Grotesk:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./src/all.min.css" />
+    <link rel="stylesheet" href="./src/output.css" />
+    <link rel="stylesheet" href="./src/input.css" />
+    <title>Portfolio</title>
+  </head>
+  <body>
+    <!-- HEADER SECTION START -->
+    <nav class="bg-[#0A0F1C] border-b border-[#243049]">
+      <div class="max-w-myContainer mx-auto">
+        <div class="flex items-center">
+          <div class="logo w-[25%] py-8.75">
+            <a href="#"><img src="./assets/Logo.png" alt="" srcset="" /></a>
+          </div>
+          <div class="menu w-[55%] py-10">
+            <ul
+              class="flex items-center font-inter font-medium text-[15px] text-[#F1F5F9] gap-x-10"
+            >
+              <li class=""><a href="#" class="inline-block">Home</a></li>
+              <li><a href="#" class="inline-block">About</a></li>
+              <li><a href="#" class="inline-block">Skills</a></li>
+              <li><a href="#" class="inline-block">Projects</a></li>
+              <li><a href="#" class="inline-block">Experience</a></li>
+              <li><a href="#" class="inline-block">Contact</a></li>
+            </ul>
+          </div>
+          <div class="button w-[20%] py-6">
+            <a
+              href="#"
+              class="inline-block font-inter font-semibold text-[15px] text-[#F1F5F9] py-3.5 px-6 bg-[#243049] rounded-md"
+              >Download CV</a
+            >
+          </div>
+        </div>
+      </div>
+    </nav>
+    <!-- HEADER SECTION END -->
+
+    <!-- BANNER SECTION START -->
+    <section id="banner" class="py-25 bg-[#0A0F1C]">
+      <div class="max-w-myContainer mx-auto">
+        <div class="flex">
+          <div class="banner_txt w-[50%]">
+            <h3 class="font-inter font-medium text-[14px] text-[#22C55E]">
+              Available for freelance & full-time roles
+            </h3>
+            <h1
+              class="font-grotesk font-bold text-[68px] text-[#F1F5F9] leading-[108%] mt-7"
+            >
+              Hi, I'm Aymon. I build full-stack
+              <span class="text-[#22C55E]">MERN</span> web apps.
+            </h1>
+            <p
+              class="mt-7 font-inter font-normal text-[19px] text-[#94A3B8] w-150"
+            >
+              Full-Stack Developer crafting fast, scalable and beautiful
+              products with MongoDB, Express.js, React & Node.js — from
+              pixel-perfect UI to secure REST/GraphQL APIs and cloud deployment.
+            </p>
+            <a
+              href="#"
+              class="inline-block font-inter font-semibold text-[15px] text-[#F1F5F9] py-3.5 px-6 bg-[#243049] rounded-md hover:text-[#05130A] hover:bg-[#22C55E] transition-all duration-300 mt-9 mr-4"
+              >View My Work
+              <span class="ml-1 items-center"
+                ><i class="fa-solid fa-arrow-right-long"></i></span
+            ></a>
+            <a
+              href="#"
+              class="inline-block font-inter font-semibold text-[15px] text-[#F1F5F9] py-3.5 px-6 bg-[#243049] rounded-md hover:text-[#05130A] hover:bg-[#22C55E] transition-all duration-300 mt-9"
+              >Let's Talk</a
+            >
+            <div class="flex">
+              <div class="flex items-center">
+                <span
+                  class="inline-block font-inter font-normal text-[14px] text-[#94A3B8] mt-7 mr-3.5"
+                  >Find me on</span
+                >
+              </div>
+              <a href="#">
+                <span
+                  class="inline-block font-inter font-normal text-[#F1F5F9] text-[16px] px-2.75 py-2 bg-[#243049] mr-3.5 mt-7 rounded-2xl"
+                  ><i class="fa-brands fa-github"></i
+                ></span>
+              </a>
+              <a href="#">
+                <span
+                  class="inline-block font-inter font-normal text-[#F1F5F9] text-[16px] px-2.75 py-2 bg-[#243049] mr-3.5 mt-7 rounded-2xl"
+                  ><i class="fa-brands fa-linkedin-in"></i
+                ></span>
+              </a>
+              <a href="#">
+                <span
+                  class="inline-block font-inter font-normal text-[#F1F5F9] text-[16px] px-2.75 py-2 bg-[#243049] mr-3.5 mt-7 rounded-2xl"
+                  ><i class="fa-solid fa-xmark"></i
+                ></span>
+              </a>
+              <a href="#">
+                <span
+                  class="inline-block font-inter font-normal text-[#F1F5F9] text-[16px] px-2.75 py-2 bg-[#243049] mr-3.5 mt-7 rounded-2xl"
+                  ><i class="fa-regular fa-envelope"></i
+                ></span>
+              </a>
+            </div>
+          </div>
+
+          <div class="w-[50%]">
+            <div class="relative mt-20 ml-15">
+              <img src="./assets/banner.png" alt="" />
+            </div>
+            <a
+              href="#"
+              class="font-inter font-semibold text-[14px] text-[#F1F5F9] py-2.5 px-8.75 bg-[#243049] rounded-md inline-block mr-4 absolute bottom-[9%] right-[27%]"
+              ><span class="text-yellow-300 mr-2"
+                ><i class="fa-solid fa-bolt"></i></span
+              >99 Lighthouse</a
+            >
+            <a
+              href="#"
+              class="font-inter font-semibold text-[14px] text-[#F1F5F9] py-2.5 px-8.75 bg-[#243049] rounded-md inline-block absolute bottom-[9%] right-[13.3%]"
+              ><span class="text-yellow-300 mr-2"
+                ><i class="fa-solid fa-rocket"></i></span
+              >40+ apps shipped</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- BANNER SECTION END -->
+    <!-- SCORE SECTION START -->
+    <section id="score" class="bg-[#0A0F1C]">
+      <div class="max-w-myContainer mx-auto">
+        <div class="flex">
+          <div class="w-[1/4] bg-[#243049] py-7 pl-7 pr-27 rounded-[20px] mr-6">
+            <h3 class="font-grotesk font-bold text-[44px] text-[#F1F5F9]">
+              3 <span class="text-[#22C55E]">+</span>
+            </h3>
+            <p class="font-inter font-medium text-[15px] text-[#94A3B8]">
+              Years of experience
+            </p>
+          </div>
+          <div class="w-[1/4] bg-[#243049] py-7 pl-7 pr-27 rounded-[20px] mr-6">
+            <h3 class="font-grotesk font-bold text-[44px] text-[#F1F5F9]">
+              40<span class="text-[#22C55E]">+</span>
+            </h3>
+            <p class="font-inter font-medium text-[15px] text-[#94A3B8]">
+              Projects delivered
+            </p>
+          </div>
+          <div class="w-[1/4] bg-[#243049] py-7 pl-7 pr-41 rounded-[20px] mr-6">
+            <h3 class="font-grotesk font-bold text-[44px] text-[#F1F5F9]">
+              25 <span class="text-[#22C55E]">+</span>
+            </h3>
+            <p class="font-inter font-medium text-[15px] text-[#94A3B8]">
+              Happy clients
+            </p>
+          </div>
+          <div class="w-[1/4] bg-[#243049] py-7 pl-7 pr-27 rounded-[20px] mr-6">
+            <h3 class="font-grotesk font-bold text-[44px] text-[#F1F5F9]">
+              15 <span class="text-[#22C55E]">+</span>
+            </h3>
+            <p class="font-inter font-medium text-[15px] text-[#94A3B8]">
+              Technologies mastered
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- SCORE SECTION END -->
+
+    <!-- ABOUT SECTION START -->
+    <section id="about" class="pt-35 pb-30 bg-[#0A0F1C]">
+      <div class="max-w-myContainer mx-auto">
+        <div class="flex">
+          <div class="w-[50%]">
+            <img src="./assets/about.png" alt="" srcset="" />
+          </div>
+
+          <div class="w-[50%]">
+            <span class="font-mono font-medium text-[14px] text-[#22C55E]"
+              >// about me</span
+            >
+            <h3
+              class="font-grotesk font-bold text-[48px] text-[#F1F5F9] leading-[115%] pt-5"
+            >
+              Turning ideas into production-ready products
+            </h3>
+            <p class="py-7 font-inter font-normal text-[17px] text-[#94A3B8]">
+              I'm a full-stack JavaScript developer who loves building
+              end-to-end web applications. From designing MongoDB schemas and
+              secure Express APIs to crafting responsive React interfaces, I own
+              the whole journey — and I care deeply about performance,
+              accessibility and clean, maintainable code.
+            </p>
+            <ul class="font-inter font-medium text-[16px] text-[#F1F5F9]">
+              <li class="mb-3.5">
+                <span class="text-[#22C55E] mr-3"
+                  ><i class="fa-solid fa-check"></i></span
+                >Building scalable REST & GraphQL APIs with Node.js + Express
+              </li>
+              <li class="mb-3.5">
+                <span class="text-[#22C55E] mr-3"
+                  ><i class="fa-solid fa-check"></i></span
+                >Pixel-perfect, responsive UIs with React, Next.js & Tailwind
+              </li>
+              <li class="mb-3.5">
+                <span class="text-[#22C55E] mr-3"
+                  ><i class="fa-solid fa-check"></i></span
+                >JWT / OAuth authentication, role-based access & security best
+                practices
+              </li>
+              <li>
+                <span class="text-[#22C55E] mr-3"
+                  ><i class="fa-solid fa-check"></i></span
+                >CI/CD, Docker and cloud deployment on AWS & Vercel
+              </li>
+            </ul>
+            <a
+              href="#"
+              class="inline-block font-inter font-semibold text-[15px] text-[#F1F5F9] py-3.5 px-6 bg-[#243049] rounded-md hover:text-[#05130A] hover:bg-[#22C55E] transition-all duration-300 mt-9 mr-4"
+              >Download Resume
+              <span class="ml-1 items-center"
+                ><i class="fa-solid fa-arrow-right-long"></i></span
+            ></a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ABOUT SECTION END -->
+
+    <!-- TECH SECTION START -->
+    <section id="tech" class="pt-25 pb-30 bg-[#0A0F1C]">
+      <div class="max-w-myContainer mx-auto">
+        <span class="font-mono font-medium text-[14px] text-[#22C55E]"
+          >// tech stack</span
+        >
+        <h3
+          class="font-grotesk font-bold text-[48px] text-[#F1F5F9] leading-[115%] pt-5"
+        >
+          Tools I use to ship
+        </h3>
+        <p class="py-7 font-inter font-normal text-[17px] text-[#94A3B8]">
+          A modern JavaScript stack, end to end — from the database to the
+          browser.
+        </p>
+
+        <div class="mt-14">
+          <div class="flex">
+            <div
+              class="w-[50%] py-8 pl-8 bg-[#111827] rounded-2xl border border-[#243049] shadow-md mr-6.5"
+            >
+              <div class="mb-5">
+                <span
+                  class="text-[#38BDF8] font-mono font-medium text-[18px] bg-[#111827] h-8 w-8 rounded-lg inline-block leading-8 text-center"
+                  >M</span
+                ><span
+                  class="font-grotesk font-bold text-[22px] text-[#F1F5F9] py-2 pl-3.5"
+                  >Frontend</span
+                >
+              </div>
+              <div class="flex">
+                <div class="w-[1/4] mr-2.5">
+                  <span
+                    class="inline-block pl-8 font-mono font-medium text-[13px] text-[#F1F5F9] py-1.75 pr-4 bg-[#1a2235] border border-[#243049] rounded-2xl relative before:content-[''] before:h-2 before:w-2 before:bg-[#22C55E] before:rounded-full before:absolute before:top-[50%] before:left-[20%] before:-translate-y-1/2"
+                    >React</span
+                  >
+                </div>
+                <div class="w-[1/4] mr-2.5">
+                  <span
+                    class="inline-block pl-8 font-mono font-medium text-[13px] text-[#F1F5F9] py-1.75 pr-4 bg-[#1a2235] border border-[#243049] rounded-2xl relative before:content-[''] before:h-2 before:w-2 before:bg-[#22C55E] before:rounded-full before:absolute before:top-[50%] before:left-[18%] before:-translate-y-1/2"
+                    >Next.js</span
+                  >
+                </div>
+                <div class="w-[1/4] mr-2.5">
+                  <span
+                    class="inline-block pl-8 font-mono font-medium text-[13px] text-[#F1F5F9] py-1.75 pr-4 bg-[#1a2235] border border-[#243049] rounded-2xl relative before:content-[''] before:h-2 before:w-2 before:bg-[#22C55E] before:rounded-full before:absolute before:top-[50%] before:left-[15%] before:-translate-y-1/2"
+                    >TypeScript</span
+                  >
+                </div>
+                <div class="w-[1/4] mr-2.5">
+                  <span
+                    class="inline-block pl-8 font-mono font-medium text-[13px] text-[#F1F5F9] py-1.75 pr-4 bg-[#1a2235] border border-[#243049] rounded-2xl relative before:content-[''] before:h-2 before:w-2 before:bg-[#22C55E] before:rounded-full before:absolute before:top-[50%] before:left-[12%] before:-translate-y-1/2"
+                    >Redux Toolkit</span
+                  >
+                </div>
+              </div>
+
+              <div class="flex">
+                <div class="w-[1/4] mr-2.5 mt-2.5">
+                  <span
+                    class="inline-block pl-8 font-mono font-medium text-[13px] text-[#F1F5F9] py-1.75 pr-4 bg-[#1a2235] border border-[#243049] rounded-2xl relative before:content-[''] before:h-2 before:w-2 before:bg-[#22C55E] before:rounded-full before:absolute before:top-[50%] before:left-[12%] before:-translate-y-1/2"
+                    >Tailwind CSS</span
+                  >
+                </div>
+                <div class="w-[1/4] mr-2.5 mt-2.5">
+                  <span
+                    class="inline-block pl-8 font-mono font-medium text-[13px] text-[#F1F5F9] py-1.75 pr-4 bg-[#1a2235] border border-[#243049] rounded-2xl relative before:content-[''] before:h-2 before:w-2 before:bg-[#22C55E] before:rounded-full before:absolute before:top-[50%] before:left-[12%] before:-translate-y-1/2"
+                    >Framer Motion</span
+                  >
+                </div>
+              </div>
+            </div>
+            <div
+              class="w-[50%] py-8 pl-8 bg-[#111827] rounded-2xl border border-[#243049] shadow-md"
+            >
+              <div class="mb-5">
+                <span
+                  class="text-[#22C55E] font-mono font-medium text-[18px] bg-[#111827] h-8 w-8 rounded-lg inline-block leading-8 text-center"
+                  >E</span
+                ><span
+                  class="font-grotesk font-bold text-[22px] text-[#F1F5F9] py-2 pl-3.5"
+                  >Backend</span
+                >
+              </div>
+              <div class="flex">
+                <div class="w-[1/4] mr-2.5">
+                  <span
+                    class="inline-block pl-8 font-mono font-medium text-[13px] text-[#F1F5F9] py-1.75 pr-4 bg-[#1a2235] border border-[#243049] rounded-2xl relative before:content-[''] before:h-2 before:w-2 before:bg-[#22C55E] before:rounded-full before:absolute before:top-[50%] before:left-[20%] before:-translate-y-1/2"
+                    >Node.js</span
+                  >
+                </div>
+                <div class="w-[1/4] mr-2.5">
+                  <span
+                    class="inline-block pl-8 font-mono font-medium text-[13px] text-[#F1F5F9] py-1.75 pr-4 bg-[#1a2235] border border-[#243049] rounded-2xl relative before:content-[''] before:h-2 before:w-2 before:bg-[#22C55E] before:rounded-full before:absolute before:top-[50%] before:left-[15%] before:-translate-y-1/2"
+                    >Express.js</span
+                  >
+                </div>
+                <div class="w-[1/4] mr-2.5">
+                  <span
+                    class="inline-block pl-8 font-mono font-medium text-[13px] text-[#F1F5F9] py-1.75 pr-4 bg-[#1a2235] border border-[#243049] rounded-2xl relative before:content-[''] before:h-2 before:w-2 before:bg-[#22C55E] before:rounded-full before:absolute before:top-[50%] before:left-[15%] before:-translate-y-1/2"
+                    >REST API</span
+                  >
+                </div>
+                <div class="w-[1/4] mr-2.5">
+                  <span
+                    class="inline-block pl-8 font-mono font-medium text-[13px] text-[#F1F5F9] py-1.75 pr-4 bg-[#1a2235] border border-[#243049] rounded-2xl relative before:content-[''] before:h-2 before:w-2 before:bg-[#22C55E] before:rounded-full before:absolute before:top-[50%] before:left-[12%] before:-translate-y-1/2"
+                    >GraphQL</span
+                  >
+                </div>
+              </div>
+
+              <div class="flex">
+                <div class="w-[1/4] mr-2.5 mt-2.5">
+                  <span
+                    class="inline-block pl-8 font-mono font-medium text-[13px] text-[#F1F5F9] py-1.75 pr-4 bg-[#1a2235] border border-[#243049] rounded-2xl relative before:content-[''] before:h-2 before:w-2 before:bg-[#22C55E] before:rounded-full before:absolute before:top-[50%] before:left-[12%] before:-translate-y-1/2"
+                    >Socket.io</span
+                  >
+                </div>
+                <div class="w-[1/4] mr-2.5 mt-2.5">
+                  <span
+                    class="inline-block pl-8 font-mono font-medium text-[13px] text-[#F1F5F9] py-1.75 pr-4 bg-[#1a2235] border border-[#243049] rounded-2xl relative before:content-[''] before:h-2 before:w-2 before:bg-[#22C55E] before:rounded-full before:absolute before:top-[50%] before:left-[12%] before:-translate-y-1/2"
+                    >JWT Auth</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-6.5">
+            <div class="flex">
+              <div
+                class="w-[50%] py-8 pl-8 bg-[#111827] rounded-2xl border border-[#243049] shadow-md mr-6.5"
+              >
+                <div class="mb-5">
+                  <span
+                    class="text-[#22C55E] font-mono font-medium text-[18px] bg-[#111827] h-8 w-8 rounded-lg inline-block leading-8 text-center"
+                    >D</span
+                  ><span
+                    class="font-grotesk font-bold text-[22px] text-[#F1F5F9] py-2 pl-3.5"
+                    >Database</span
+                  >
+                </div>
+                <div class="flex">
+                  <div class="w-[1/4] mr-2.5">
+                    <span
+                      class="inline-block pl-8 font-mono font-medium text-[13px] text-[#F1F5F9] py-1.75 pr-4 bg-[#1a2235] border border-[#243049] rounded-2xl relative before:content-[''] before:h-2 before:w-2 before:bg-[#22C55E] before:rounded-full before:absolute before:top-[50%] before:left-[20%] before:-translate-y-1/2"
+                      >MongoDB</span
+                    >
+                  </div>
+                  <div class="w-[1/4] mr-2.5">
+                    <span
+                      class="inline-block pl-8 font-mono font-medium text-[13px] text-[#F1F5F9] py-1.75 pr-4 bg-[#1a2235] border border-[#243049] rounded-2xl relative before:content-[''] before:h-2 before:w-2 before:bg-[#22C55E] before:rounded-full before:absolute before:top-[50%] before:left-[18%] before:-translate-y-1/2"
+                      >Mongoose</span
+                    >
+                  </div>
+                  <div class="w-[1/4] mr-2.5">
+                    <span
+                      class="inline-block pl-8 font-mono font-medium text-[13px] text-[#F1F5F9] py-1.75 pr-4 bg-[#1a2235] border border-[#243049] rounded-2xl relative before:content-[''] before:h-2 before:w-2 before:bg-[#22C55E] before:rounded-full before:absolute before:top-[50%] before:left-[15%] before:-translate-y-1/2"
+                      >Redis</span
+                    >
+                  </div>
+                  <div class="w-[1/4] mr-2.5">
+                    <span
+                      class="inline-block pl-8 font-mono font-medium text-[13px] text-[#F1F5F9] py-1.75 pr-4 bg-[#1a2235] border border-[#243049] rounded-2xl relative before:content-[''] before:h-2 before:w-2 before:bg-[#22C55E] before:rounded-full before:absolute before:top-[50%] before:left-[12%] before:-translate-y-1/2"
+                      >PostgreSQL</span
+                    >
+                  </div>
+                </div>
+
+                <div class="flex">
+                  <div class="w-[1/4] mr-2.5 mt-2.5">
+                    <span
+                      class="inline-block pl-8 font-mono font-medium text-[13px] text-[#F1F5F9] py-1.75 pr-4 bg-[#1a2235] border border-[#243049] rounded-2xl relative before:content-[''] before:h-2 before:w-2 before:bg-[#22C55E] before:rounded-full before:absolute before:top-[50%] before:left-[12%] before:-translate-y-1/2"
+                      >Prisma</span
+                    >
+                  </div>
+                </div>
+              </div>
+              <div
+                class="w-[50%] py-8 pl-8 bg-[#111827] rounded-2xl border border-[#243049] shadow-md"
+              >
+                <div class="mb-5">
+                  <span
+                    class="text-[#38BDF8] font-mono font-medium text-[18px] bg-[#111827] h-8 w-8 rounded-lg inline-block leading-8 text-center"
+                    >T</span
+                  ><span
+                    class="font-grotesk font-bold text-[22px] text-[#F1F5F9] py-2 pl-3.5"
+                    >DevOps & Tools</span
+                  >
+                </div>
+                <div class="flex">
+                  <div class="w-[1/4] mr-2.5">
+                    <span
+                      class="inline-block pl-8 font-mono font-medium text-[13px] text-[#F1F5F9] py-1.75 pr-4 bg-[#1a2235] border border-[#243049] rounded-2xl relative before:content-[''] before:h-2 before:w-2 before:bg-[#22C55E] before:rounded-full before:absolute before:top-[50%] before:left-[13%] before:-translate-y-1/2"
+                      >Git & GitHub</span
+                    >
+                  </div>
+                  <div class="w-[1/4] mr-2.5">
+                    <span
+                      class="inline-block pl-8 font-mono font-medium text-[13px] text-[#F1F5F9] py-1.75 pr-4 bg-[#1a2235] border border-[#243049] rounded-2xl relative before:content-[''] before:h-2 before:w-2 before:bg-[#22C55E] before:rounded-full before:absolute before:top-[50%] before:left-[15%] before:-translate-y-1/2"
+                      >Docker</span
+                    >
+                  </div>
+                  <div class="w-[1/4] mr-2.5">
+                    <span
+                      class="inline-block pl-8 font-mono font-medium text-[13px] text-[#F1F5F9] py-1.75 pr-4 bg-[#1a2235] border border-[#243049] rounded-2xl relative before:content-[''] before:h-2 before:w-2 before:bg-[#22C55E] before:rounded-full before:absolute before:top-[50%] before:left-[15%] before:-translate-y-1/2"
+                      >AWS</span
+                    >
+                  </div>
+                  <div class="w-[1/4] mr-2.5">
+                    <span
+                      class="inline-block pl-8 font-mono font-medium text-[13px] text-[#F1F5F9] py-1.75 pr-4 bg-[#1a2235] border border-[#243049] rounded-2xl relative before:content-[''] before:h-2 before:w-2 before:bg-[#22C55E] before:rounded-full before:absolute before:top-[50%] before:left-[12%] before:-translate-y-1/2"
+                      >Vercel</span
+                    >
+                  </div>
+                </div>
+
+                <div class="flex">
+                  <div class="w-[1/4] mr-2.5 mt-2.5">
+                    <span
+                      class="inline-block pl-8 font-mono font-medium text-[13px] text-[#F1F5F9] py-1.75 pr-4 bg-[#1a2235] border border-[#243049] rounded-2xl relative before:content-[''] before:h-2 before:w-2 before:bg-[#22C55E] before:rounded-full before:absolute before:top-[50%] before:left-[12%] before:-translate-y-1/2"
+                      >CI/CD</span
+                    >
+                  </div>
+                  <div class="w-[1/4] mr-2.5 mt-2.5">
+                    <span
+                      class="inline-block pl-8 font-mono font-medium text-[13px] text-[#F1F5F9] py-1.75 pr-4 bg-[#1a2235] border border-[#243049] rounded-2xl relative before:content-[''] before:h-2 before:w-2 before:bg-[#22C55E] before:rounded-full before:absolute before:top-[50%] before:left-[12%] before:-translate-y-1/2"
+                      >Postman</span
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- TECH SECTION END -->
+
+    <!-- FEATURED WORK SECTION START -->
+    <section id="featured" class="py-30 bg-[#0A0F1C]">
+      <div class="max-w-myContainer mx-auto">
+        <div class="flex mb-14.25">
+          <div class="w-[50%]">
+            <span class="font-mono font-medium text-[14px] text-[#22C55E]"
+              >// featured work</span
+            >
+            <h3
+              class="font-grotesk font-bold text-[48px] text-[#F1F5F9] leading-[115%] pt-5"
+            >
+              Selected projects
+            </h3>
+            <p class="py-7 font-inter font-normal text-[17px] text-[#94A3B8]">
+              Real-world MERN applications — designed, built and deployed end to
+              end.
+            </p>
+          </div>
+
+          <div class="w-[50%] flex items-end justify-end mb-8">
+            <div class="">
+              <a
+                href="#"
+                class="inline-block font-inter font-semibold text-[15px] text-[#F1F5F9] py-3.5 px-6 bg-[#243049] rounded-md hover:text-[#05130A] hover:bg-[#22C55E] transition-all duration-300 mt-9 mr-4"
+                >View all on GitHub
+                <span class="ml-1 items-center"
+                  ><i class="fa-solid fa-arrow-right-long"></i></span
+              ></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex mb-8.25">
+          <div class="w-[50%] mr-8.25">
+            <div
+              class="card_img flex justify-center bg-linear-to-r from-[#21C45E] to-[#0F756E] pt-10 px-13 rounded-t-2xl"
+            >
+              <img src="./assets/Browser Mock.png" alt="" srcset="" />
+            </div>
+            <div class="card_txt py-7 px-7 bg-[#111827] rounded-b-2xl">
+              <div class="flex">
+                <p
+                  class="w-[70%] text-[#F1F5F9] font-grotesk font-bold text-[22px]"
+                >
+                  ShopNest — E-commerce Platform
+                </p>
+                <div class="flex items-center">
+                  <div class="mr-5">
+                    <a href="#">
+                      <span
+                        class="w-[15%] font-inter font-semibold text-[14px] text-[#22C55E]"
+                        >Live
+                        <i class="fa-solid fa-arrow-right-long -rotate-45"></i
+                      ></span>
+                    </a>
+                  </div>
+                </div>
+                <div class="flex items-center">
+                  <div class="mr-5">
+                    <a href="#">
+                      <span
+                        class="w-[15%] font-inter font-semibold text-[14px] text-[#94A3B8]"
+                        >Github
+                        <i class="fa-solid fa-arrow-right-long -rotate-45"></i
+                      ></span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <p
+                class="font-inter font-normal text-[15px] text-[#94A3B8] w-131.5 py-3.5 leading-[160%]"
+              >
+                Full-featured online store with product search & filters, cart,
+                Stripe checkout, order tracking and a powerful admin dashboard
+                for inventory & analytics.
+              </p>
+
+              <div class="flex">
+                <div class="w-[1/4] mr-2.5">
+                  <span
+                    class="inline-block pl-8 font-mono font-medium text-[13px] text-[#F1F5F9] py-1.75 pr-4 bg-[#1a2235] border border-[#243049] rounded-2xl relative before:content-[''] before:h-2 before:w-2 before:bg-[#22C55E] before:rounded-full before:absolute before:top-[50%] before:left-[18%] before:-translate-y-1/2"
+                    >React</span
+                  >
+                </div>
+                <div class="w-[1/4] mr-2.5">
+                  <span
+                    class="inline-block pl-8 font-mono font-medium text-[13px] text-[#F1F5F9] py-1.75 pr-4 bg-[#1a2235] border border-[#243049] rounded-2xl relative before:content-[''] before:h-2 before:w-2 before:bg-[#22C55E] before:rounded-full before:absolute before:top-[50%] before:left-[15%] before:-translate-y-1/2"
+                    >Redux</span
+                  >
+                </div>
+                <div class="w-[1/4] mr-2.5">
+                  <span
+                    class="inline-block pl-8 font-mono font-medium text-[13px] text-[#F1F5F9] py-1.75 pr-4 bg-[#1a2235] border border-[#243049] rounded-2xl relative before:content-[''] before:h-2 before:w-2 before:bg-[#22C55E] before:rounded-full before:absolute before:top-[50%] before:left-[12%] before:-translate-y-1/2"
+                    >Node.js</span
+                  >
+                </div>
+                <div class="w-[1/4] mr-2.5">
+                  <span
+                    class="inline-block pl-8 font-mono font-medium text-[13px] text-[#F1F5F9] py-1.75 pr-4 bg-[#1a2235] border border-[#243049] rounded-2xl relative before:content-[''] before:h-2 before:w-2 before:bg-[#22C55E] before:rounded-full before:absolute before:top-[50%] before:left-[20%] before:-translate-y-1/2"
+                    >MongoDB</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="w-[50%] mr-8.25">
+            <div
+              class="card_img flex justify-center bg-linear-to-r from-[#38BDF7] to-[#6366F2] pt-10 px-13 rounded-t-2xl"
+            >
+              <img src="./assets/Browser Mock.png" alt="" srcset="" />
+            </div>
+            <div class="card_txt py-7 px-7 bg-[#111827] rounded-b-2xl">
+              <div class="flex">
+                <p
+                  class="w-[70%] text-[#F1F5F9] font-grotesk font-bold text-[22px]"
+                >
+                  DevConnect — Developer Network
+                </p>
+                <div class="flex items-center">
+                  <div class="mr-5">
+                    <a href="#">
+                      <span
+                        class="w-[15%] font-inter font-semibold text-[14px] text-[#22C55E]"
+                        >Live
+                        <i class="fa-solid fa-arrow-right-long -rotate-45"></i
+                      ></span>
+                    </a>
+                  </div>
+                </div>
+                <div class="flex items-center">
+                  <div class="mr-5">
+                    <a href="#">
+                      <span
+                        class="w-[15%] font-inter font-semibold text-[14px] text-[#94A3B8]"
+                        >Github
+                        <i class="fa-solid fa-arrow-right-long -rotate-45"></i
+                      ></span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <p
+                class="font-inter font-normal text-[15px] text-[#94A3B8] w-131.5 py-3.5 leading-[160%]"
+              >
+                Social platform for developers with profiles, posts, comments,
+                likes, follow system and real-time notifications powered by
+                WebSockets.
+              </p>
+
+              <div class="flex">
+                <div class="w-[1/4] mr-2.5">
+                  <span
+                    class="inline-block pl-8 font-mono font-medium text-[13px] text-[#F1F5F9] py-1.75 pr-4 bg-[#1a2235] border border-[#243049] rounded-2xl relative before:content-[''] before:h-2 before:w-2 before:bg-[#22C55E] before:rounded-full before:absolute before:top-[50%] before:left-[18%] before:-translate-y-1/2"
+                    >Next.js</span
+                  >
+                </div>
+                <div class="w-[1/4] mr-2.5">
+                  <span
+                    class="inline-block pl-8 font-mono font-medium text-[13px] text-[#F1F5F9] py-1.75 pr-4 bg-[#1a2235] border border-[#243049] rounded-2xl relative before:content-[''] before:h-2 before:w-2 before:bg-[#22C55E] before:rounded-full before:absolute before:top-[50%] before:left-[15%] before:-translate-y-1/2"
+                    >Express</span
+                  >
+                </div>
+                <div class="w-[1/4] mr-2.5">
+                  <span
+                    class="inline-block pl-8 font-mono font-medium text-[13px] text-[#F1F5F9] py-1.75 pr-4 bg-[#1a2235] border border-[#243049] rounded-2xl relative before:content-[''] before:h-2 before:w-2 before:bg-[#22C55E] before:rounded-full before:absolute before:top-[50%] before:left-[12%] before:-translate-y-1/2"
+                    >Socket.io</span
+                  >
+                </div>
+                <div class="w-[1/4] mr-2.5">
+                  <span
+                    class="inline-block pl-8 font-mono font-medium text-[13px] text-[#F1F5F9] py-1.75 pr-4 bg-[#1a2235] border border-[#243049] rounded-2xl relative before:content-[''] before:h-2 before:w-2 before:bg-[#22C55E] before:rounded-full before:absolute before:top-[50%] before:left-[20%] before:-translate-y-1/2"
+                    >MongoDB</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="flex">
+          <div class="w-[50%] mr-8.25">
+            <div
+              class="card_img flex justify-center bg-linear-to-r from-[#A854F7] to-[#ED4799] pt-10 px-13 rounded-t-2xl"
+            >
+              <img src="./assets/Browser Mock.png" alt="" srcset="" />
+            </div>
+            <div class="card_txt py-7 px-7 bg-[#111827] rounded-b-2xl">
+              <div class="flex">
+                <p
+                  class="w-[70%] text-[#F1F5F9] font-grotesk font-bold text-[22px]"
+                >
+                  TaskFlow — Project Management SaaS
+                </p>
+                <div class="flex items-center">
+                  <div class="mr-5">
+                    <a href="#">
+                      <span
+                        class="w-[15%] font-inter font-semibold text-[14px] text-[#22C55E]"
+                        >Live
+                        <i class="fa-solid fa-arrow-right-long -rotate-45"></i
+                      ></span>
+                    </a>
+                  </div>
+                </div>
+                <div class="flex items-center">
+                  <div class="mr-5">
+                    <a href="#">
+                      <span
+                        class="w-[15%] font-inter font-semibold text-[14px] text-[#94A3B8]"
+                        >Github
+                        <i class="fa-solid fa-arrow-right-long -rotate-45"></i
+                      ></span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <p
+                class="font-inter font-normal text-[15px] text-[#94A3B8] w-131.5 py-3.5 leading-[160%]"
+              >
+                Kanban boards with drag & drop, team workspaces, role-based
+                access, JWT auth and email invites. Built for speed with
+                optimistic UI updates.
+              </p>
+
+              <div class="flex">
+                <div class="w-[1/4] mr-2.5">
+                  <span
+                    class="inline-block pl-8 font-mono font-medium text-[13px] text-[#F1F5F9] py-1.75 pr-4 bg-[#1a2235] border border-[#243049] rounded-2xl relative before:content-[''] before:h-2 before:w-2 before:bg-[#22C55E] before:rounded-full before:absolute before:top-[50%] before:left-[18%] before:-translate-y-1/2"
+                    >React</span
+                  >
+                </div>
+                <div class="w-[1/4] mr-2.5">
+                  <span
+                    class="inline-block pl-8 font-mono font-medium text-[13px] text-[#F1F5F9] py-1.75 pr-4 bg-[#1a2235] border border-[#243049] rounded-2xl relative before:content-[''] before:h-2 before:w-2 before:bg-[#22C55E] before:rounded-full before:absolute before:top-[50%] before:left-[15%] before:-translate-y-1/2"
+                    >TypeScript</span
+                  >
+                </div>
+                <div class="w-[1/4] mr-2.5">
+                  <span
+                    class="inline-block pl-8 font-mono font-medium text-[13px] text-[#F1F5F9] py-1.75 pr-4 bg-[#1a2235] border border-[#243049] rounded-2xl relative before:content-[''] before:h-2 before:w-2 before:bg-[#22C55E] before:rounded-full before:absolute before:top-[50%] before:left-[12%] before:-translate-y-1/2"
+                    >Node.js</span
+                  >
+                </div>
+                <div class="w-[1/4] mr-2.5">
+                  <span
+                    class="inline-block pl-8 font-mono font-medium text-[13px] text-[#F1F5F9] py-1.75 pr-4 bg-[#1a2235] border border-[#243049] rounded-2xl relative before:content-[''] before:h-2 before:w-2 before:bg-[#22C55E] before:rounded-full before:absolute before:top-[50%] before:left-[20%] before:-translate-y-1/2"
+                    >JWT</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="w-[50%] mr-8.25">
+            <div
+              class="card_img flex justify-center bg-linear-to-r from-[#FA913D] to-[#F04545] pt-10 px-13 rounded-t-2xl"
+            >
+              <img src="./assets/Browser Mock.png" alt="" srcset="" />
+            </div>
+            <div class="card_txt py-7 px-7 bg-[#111827] rounded-b-2xl">
+              <div class="flex">
+                <p
+                  class="w-[70%] text-[#F1F5F9] font-grotesk font-bold text-[22px]"
+                >
+                  ChatWave — Real-time Chat App
+                </p>
+                <div class="flex items-center">
+                  <div class="mr-5">
+                    <a href="#">
+                      <span
+                        class="w-[15%] font-inter font-semibold text-[14px] text-[#22C55E]"
+                        >Live
+                        <i class="fa-solid fa-arrow-right-long -rotate-45"></i
+                      ></span>
+                    </a>
+                  </div>
+                </div>
+                <div class="flex items-center">
+                  <div class="mr-5">
+                    <a href="#">
+                      <span
+                        class="w-[15%] font-inter font-semibold text-[14px] text-[#94A3B8]"
+                        >Github
+                        <i class="fa-solid fa-arrow-right-long -rotate-45"></i
+                      ></span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <p
+                class="font-inter font-normal text-[15px] text-[#94A3B8] w-131.5 py-3.5 leading-[160%]"
+              >
+                1:1 and group messaging with typing indicators, online presence,
+                media sharing via Cloudinary and Redis-backed message queues.
+              </p>
+
+              <div class="flex">
+                <div class="w-[1/4] mr-2.5">
+                  <span
+                    class="inline-block pl-8 font-mono font-medium text-[13px] text-[#F1F5F9] py-1.75 pr-4 bg-[#1a2235] border border-[#243049] rounded-2xl relative before:content-[''] before:h-2 before:w-2 before:bg-[#22C55E] before:rounded-full before:absolute before:top-[50%] before:left-[18%] before:-translate-y-1/2"
+                    >React</span
+                  >
+                </div>
+                <div class="w-[1/4] mr-2.5">
+                  <span
+                    class="inline-block pl-8 font-mono font-medium text-[13px] text-[#F1F5F9] py-1.75 pr-4 bg-[#1a2235] border border-[#243049] rounded-2xl relative before:content-[''] before:h-2 before:w-2 before:bg-[#22C55E] before:rounded-full before:absolute before:top-[50%] before:left-[15%] before:-translate-y-1/2"
+                    >Socket.io</span
+                  >
+                </div>
+                <div class="w-[1/4] mr-2.5">
+                  <span
+                    class="inline-block pl-8 font-mono font-medium text-[13px] text-[#F1F5F9] py-1.75 pr-4 bg-[#1a2235] border border-[#243049] rounded-2xl relative before:content-[''] before:h-2 before:w-2 before:bg-[#22C55E] before:rounded-full before:absolute before:top-[50%] before:left-[12%] before:-translate-y-1/2"
+                    >Redis</span
+                  >
+                </div>
+                <div class="w-[1/4] mr-2.5">
+                  <span
+                    class="inline-block pl-8 font-mono font-medium text-[13px] text-[#F1F5F9] py-1.75 pr-4 bg-[#1a2235] border border-[#243049] rounded-2xl relative before:content-[''] before:h-2 before:w-2 before:bg-[#22C55E] before:rounded-full before:absolute before:top-[50%] before:left-[20%] before:-translate-y-1/2"
+                    >Express</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- FEATURED WORK SECTION END -->
+
+    <!-- EXPERIENCE SECTION START -->
+    <section id="experience" class="pt-25 pb-30 bg-[#0A0F1C]">
+      <div class="max-w-myContainer mx-auto">
+        <div class="pb-10 border-b-2 border-[#243049] mb-8">
+          <span class="font-mono font-medium text-[14px] text-[#22C55E]"
+            >// experience</span
+          >
+          <h3
+            class="font-grotesk font-bold text-[48px] text-[#F1F5F9] leading-[115%] pt-5"
+          >
+            Where I've worked
+          </h3>
+        </div>
+
+        <div class="flex pb-10 border-b-2 border-[#243049] mb-8">
+          <div class="w-[20%]">
+            <p class="font-mono font-medium text-[14px] text-[#22C55E]">
+              2024 — Present
+            </p>
+          </div>
+
+          <div class="w-[80%]">
+            <h3 class="font-grotesk font-bold text-[22px] text-[#F1F5F9]">
+              Senior MERN Stack Developer
+            </h3>
+            <span
+              class="inline-block font-inter font-medium text-[15px] text-[#38BDF8]"
+              >TechNova Solutions · Remote</span
+            >
+            <p
+              class="font-inter font-normal text-[15px] text-[#94A3B8] leading-[165%]"
+            >
+              Leading development of a multi-tenant SaaS platform serving 20k+
+              users. Re-architected the Node.js API with caching & indexing,
+              cutting response times by 60%. Mentoring 4 junior developers.
+            </p>
+          </div>
+        </div>
+
+        <div class="flex pb-10 border-b-2 border-[#243049] mb-8">
+          <div class="w-[20%]">
+            <p class="font-mono font-medium text-[14px] text-[#22C55E]">
+              2022 — 2024
+            </p>
+          </div>
+
+          <div class="w-[80%]">
+            <h3 class="font-grotesk font-bold text-[22px] text-[#F1F5F9]">
+              Full-Stack Developer
+            </h3>
+            <span
+              class="inline-block font-inter font-medium text-[15px] text-[#38BDF8]"
+              >PixelCraft Agency · Dhaka</span
+            >
+            <p
+              class="font-inter font-normal text-[15px] text-[#94A3B8] leading-[165%]"
+            >
+              Delivered 15+ client projects using React, Express and MongoDB —
+              from e-commerce stores to booking systems. Introduced CI/CD with
+              GitHub Actions and Docker.
+            </p>
+          </div>
+        </div>
+        <div class="flex pb-10 border-b-2 border-[#243049]">
+          <div class="w-[20%]">
+            <p class="font-mono font-medium text-[14px] text-[#22C55E]">
+              2021 — 2022
+            </p>
+          </div>
+
+          <div class="w-[80%]">
+            <h3 class="font-grotesk font-bold text-[22px] text-[#F1F5F9]">
+              Frontend Developer (Freelance)
+            </h3>
+            <span
+              class="inline-block font-inter font-medium text-[15px] text-[#38BDF8]"
+              >Upwork & Fiverr</span
+            >
+            <p
+              class="font-inter font-normal text-[15px] text-[#94A3B8] leading-[165%]"
+            >
+              Built responsive landing pages and React dashboards for
+              international clients, maintaining a 5.0★ rating with 100% job
+              success.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- EXPERIENCE SECTION END -->
+
+    <!-- TESTIMONIALS SECTION START -->
+    <section id="testimonials" class="pt-25 pb-30 bg-[#0A0F1C]">
+      <div class="max-w-myContainer mx-auto">
+        <div class="mb-12">
+          <span class="font-mono font-medium text-[14px] text-[#22C55E]"
+            >// testimonials</span
+          >
+          <h3
+            class="font-grotesk font-bold text-[48px] text-[#F1F5F9] leading-[115%] pt-5"
+          >
+            What clients say
+          </h3>
+        </div>
+
+        <!-- CARD START -->
+        <div class="flex">
+          <div
+            class="w-[1/3] bg-[#111827] py-8 px-8 border-2 border-[#243049] rounded-2xl mr-6"
+          >
+            <div class="">
+              <span
+                class="inline-block font-inter font-normal text-[16px] text-[#22C55E]"
+                ><i class="fa-solid fa-star"></i
+              ></span>
+              <span
+                class="inline-block font-inter font-normal text-[16px] text-[#22C55E]"
+                ><i class="fa-solid fa-star"></i
+              ></span>
+              <span
+                class="inline-block font-inter font-normal text-[16px] text-[#22C55E]"
+                ><i class="fa-solid fa-star"></i
+              ></span>
+              <span
+                class="inline-block font-inter font-normal text-[16px] text-[#22C55E]"
+                ><i class="fa-solid fa-star"></i
+              ></span>
+            </div>
+            <p
+              class="font-inter font-normal text-[17px] text-[#F1F5F9] leading-[165%] py-6"
+            >
+              “Aymon delivered our MERN app ahead of schedule. Clean code, great
+              communication and a real eye for UX.”
+            </p>
+
+            <div class="flex">
+              <div class="w-[20%] flex items-center">
+                <span
+                  class="font-inter font-semibold text-[14px] text-[#22C55E] py-3 px-3 bg-[#1A2235] rounded-full"
+                  >SJ</span
+                >
+              </div>
+
+              <div class="w-[80%" ]>
+                <h3 class="font-inter font-semibold text-[15px] text-[#F1F5F9]">
+                  Sarah Johnson
+                </h3>
+                <p class="font-inter font-normal text-[13px] text-[#94A3B8]">
+                  Founder, BrightCart
+                </p>
+              </div>
+            </div>
+          </div>
+          <div
+            class="w-[1/3] bg-[#111827] py-8 px-8 border-2 border-[#243049] rounded-2xl mr-6"
+          >
+            <div class="">
+              <span
+                class="inline-block font-inter font-normal text-[16px] text-[#22C55E]"
+                ><i class="fa-solid fa-star"></i
+              ></span>
+              <span
+                class="inline-block font-inter font-normal text-[16px] text-[#22C55E]"
+                ><i class="fa-solid fa-star"></i
+              ></span>
+              <span
+                class="inline-block font-inter font-normal text-[16px] text-[#22C55E]"
+                ><i class="fa-solid fa-star"></i
+              ></span>
+              <span
+                class="inline-block font-inter font-normal text-[16px] text-[#22C55E]"
+                ><i class="fa-solid fa-star"></i
+              ></span>
+            </div>
+            <p
+              class="font-inter font-normal text-[17px] text-[#F1F5F9] leading-[165%] py-6"
+            >
+              “The API he built handles thousands of requests without breaking a
+              sweat. Truly a full-stack problem solver.”
+            </p>
+
+            <div class="flex">
+              <div class="w-[20%] flex items-center">
+                <span
+                  class="font-inter font-semibold text-[14px] text-[#22C55E] py-3 px-3 bg-[#1A2235] rounded-full"
+                  >MD</span
+                >
+              </div>
+
+              <div class="w-[80%" ]>
+                <h3 class="font-inter font-semibold text-[15px] text-[#F1F5F9]">
+                  Mark Daniels
+                </h3>
+                <p class="font-inter font-normal text-[13px] text-[#94A3B8]">
+                  CTO, Flowly
+                </p>
+              </div>
+            </div>
+          </div>
+          <div
+            class="w-[1/3] bg-[#111827] py-8 px-8 border-2 border-[#243049] rounded-2xl mr-6"
+          >
+            <div class="">
+              <span
+                class="inline-block font-inter font-normal text-[16px] text-[#22C55E]"
+                ><i class="fa-solid fa-star"></i
+              ></span>
+              <span
+                class="inline-block font-inter font-normal text-[16px] text-[#22C55E]"
+                ><i class="fa-solid fa-star"></i
+              ></span>
+              <span
+                class="inline-block font-inter font-normal text-[16px] text-[#22C55E]"
+                ><i class="fa-solid fa-star"></i
+              ></span>
+              <span
+                class="inline-block font-inter font-normal text-[16px] text-[#22C55E]"
+                ><i class="fa-solid fa-star"></i
+              ></span>
+            </div>
+            <p
+              class="font-inter font-normal text-[17px] text-[#F1F5F9] leading-[165%] py-6"
+            >
+              “From idea to deployment, he handled everything. Our dashboard is
+              fast, beautiful and easy to maintain.”
+            </p>
+
+            <div class="flex">
+              <div class="w-[20%] flex items-center">
+                <span
+                  class="font-inter font-semibold text-[14px] text-[#22C55E] py-3 px-3 bg-[#1A2235] rounded-full"
+                  >NR</span
+                >
+              </div>
+
+              <div class="w-[80%" ]>
+                <h3 class="font-inter font-semibold text-[15px] text-[#F1F5F9]">
+                  Nadia Rahman
+                </h3>
+                <p class="font-inter font-normal text-[13px] text-[#94A3B8]">
+                  Product Lead, Nexa
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- CARD END -->
+      </div>
+    </section>
+    <!-- TESTIMONIALS SECTION END -->
+
+    <!-- CONTACT SECTION START -->
+    <section id="contact" class="pt-15 pb-30 bg-[#0A0F1C]">
+      <div class="max-w-myContainer mx-auto">
+        <div class="p-16 bg-linear-to-r from-[#111827] to-[#0D3324] border-2 border-[#243049] rounded-2xl">
+          <div class="flex">
+            <div class="w-[50%] mr-16">
+              <span class="font-mono font-medium text-[14px] text-[#22C55E]"
+                >// get in touch</span
+              >
+              <h3
+                class="font-grotesk font-bold text-[48px] text-[#F1F5F9] leading-[115%] pt-5"
+              >
+                Have a project in mind? Let's build it together.
+              </h3>
+              <p
+                class="py-7 font-inter font-normal text-[17px] text-[#94A3B8] leading-[165%]"
+              >
+                I'm currently open to freelance projects and full-time
+                opportunities. Drop a message and I'll get back within 24 hours.
+              </p>
+
+              <div class="flex mb-4">
+                <div class="w-[10%] flex items-center">
+                  <span
+                    class="inline-block font-inter font-semibold text-[14px] text-[#22C55E] py-3 px-4 bg-[#1A2235] rounded-full"
+                    ><i class="fa-regular fa-envelope"></i
+                  ></span>
+                </div>
+
+                <div class="w-[80%] flex items-center">
+                  <h3
+                    class="font-inter font-semibold text-[15px] text-[#F1F5F9]"
+                  >
+                    hello@alamin.dev
+                  </h3>
+                </div>
+              </div>
+              <div class="flex">
+                <div class="w-[10%] flex items-center">
+                  <span
+                    class="inline-block font-inter font-semibold text-[14px] text-[#22C55E] py-3 px-4 bg-[#1A2235] rounded-full"
+                    ><i class="fa-solid fa-location-dot"></i
+                  ></span>
+                </div>
+
+                <div class="w-[80%] flex items-center">
+                  <h3
+                    class="font-inter font-semibold text-[15px] text-[#F1F5F9]"
+                  >
+                    Dhaka, Bangladesh · Open to remote
+                  </h3>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="w-[50%] p-8 bg-[#040e0b] border-2 border-[#243049] rounded-2xl"
+            >
+              <form action="">
+                <div class="flex">
+                  <div class="w-[50%] mr-5">
+                    <label
+                      for=""
+                      class="font-inter font-medium text-[14px] text-[#94A3B8]"
+                      >Your name</label
+                    >
+                    <div class="">
+                      <input
+                        type="text"
+                        placeholder="John Doe"
+                        class="inline-block placeholder:font-inter placeholder:font-normal placeholder:text-[14px] placeholder:text-[#94A3B8] py-4 pl-3.5 bg-[#243049] rounded-2xl mt-2 outline-0 w-full font-inter font-normal text-[14px] text-[#94A3B8]"
+                      />
+                    </div>
+                  </div>
+                  <div class="w-[50%]">
+                    <label
+                      for=""
+                      class="font-inter font-medium text-[14px] text-[#94A3B8]"
+                      >Email</label
+                    >
+                    <div class="">
+                      <input
+                        type="text"
+                        placeholder="john@email.com"
+                        class="inline-block placeholder:font-inter placeholder:font-normal placeholder:text-[14px] placeholder:text-[#94A3B8] py-4 pl-3.5 bg-[#243049] rounded-2xl mt-2 outline-0 w-full font-inter font-normal text-[14px] text-[#94A3B8]"
+                      />
+                    </div>
+                  </div>
+                </div>
+
+                <div class="my-4.5">
+                  <label
+                    for=""
+                    class="font-inter font-medium text-[14px] text-[#94A3B8]"
+                    >Subject</label
+                  >
+                  <div class="">
+                    <input
+                      type="text"
+                      placeholder="project Inquiry"
+                      class="placeholder:font-inter placeholder:font-normal placeholder:text-[14px] placeholder:text-[#94A3B8] py-4 pl-3.5 bg-[#243049] rounded-2xl mt-2 outline-0 w-full font-inter font-normal text-[14px] text-[#94A3B8]"
+                    />
+                  </div>
+                </div>
+                <div class="">
+                  <label
+                    for=""
+                    class="font-inter font-medium text-[14px] text-[#94A3B8]"
+                    >Message</label
+                  ><br />
+
+                  <textarea
+                    name=""
+                    id=""
+                    cols="30"
+                    rows="5"
+                    placeholder="Tell me about your project..."
+                    class="placeholder:font-inter placeholder:font-normal placeholder:text-[14px] placeholder:text-[#94A3B8] py-4 pl-3.5 bg-[#243049] rounded-2xl mt-2 outline-0 w-full font-inter font-normal text-[14px] text-[#94A3B8]"
+                  ></textarea>
+                </div>
+                <div class="">
+                  <a
+                    href="#"
+                    class="inline-block font-inter font-semibold text-[15px] text-[#05130A] py-3.5 px-6 bg-[#22C55E] rounded-md mt-9 mr-4 w-full text-center"
+                    >Send Message
+                    <span class="ml-1 items-center"
+                      ><i class="fa-solid fa-arrow-right-long"></i></span
+                  ></a>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- CONTACT SECTION END -->
+
+    <!-- FOOTER SECTION START -->
+     <section id="footer" class="bg-[#0A0F1C] pt-8 pb-10 border-t-2 border-[#243049]">
+
+      <div class="max-w-myContainer mx-auto">
+        <div class="flex">
+          <div class="logo w-[30%]">
+            <a href="#"><img src="./assets/Logo.png" alt="" srcset=""></a>
+          </div>
+
+          <p class="text-center w-[50%] font-inter font-normal text-[14px] text-[#94A3B8]">© 2026 Aymon. Built with React, Node.js & lots of ☕</p>
+
+          <ul class="w-[25%] flex gap-x-7 font-inter font-medium text-[14px] text-[#94A3B8]">
+            <li><a href="#">GitHub</a></li>
+            <li><a href="#">LinkedIn</a></li>
+            <li><a href="#">Twitter</a></li>
+            <li><a href="#">Resume</a></li>
+          </ul>
+        </div>
+      </div>
+
+     </section>
+    <!-- FOOTER SECTION END -->
+  </body>
+</html>
